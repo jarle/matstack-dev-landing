@@ -23,7 +23,7 @@
       "#database/*": ["./database/*.js"],
       "#start/*": ["./start/*.js"],
       "#config/*": ["./config/*.js"],
-      "~/*": [ "./resources/remix_app/*" ]
+      "~/*": ["./resources/remix_app/*"]
     }
   }
 }

@@ -8,7 +8,7 @@ module.exports = {
       cron_restart: '10 */6 * * *',
       env: {
         NODE_ENV: 'production',
-      }
+      },
     },
   ],
 }
